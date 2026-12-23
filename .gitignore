@@ -1,0 +1,20 @@
+# Build and local tooling outputs
+bin/
+obj/
+dist/
+.tools/
+.scratch/
+.vs/
+*.user
+*.suo
+
+# Local FFmpeg binaries (not committed; use scripts/fetch-ffmpeg.ps1 or the release zip)
+vendor/ffmpeg/ffmpeg.exe
+vendor/ffmpeg/ffprobe.exe
+
+# Local-only release / credential operation notes
+docs/发布记录.md
+
+# OS noise
+Thumbs.db
+.DS_Store
