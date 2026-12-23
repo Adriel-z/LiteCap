@@ -1,0 +1,20 @@
+LiteCap tests — temp: <TEMP>\LiteCapTests-20261223-175712-73ec1
+FFmpeg: <WORKSPACE>\tests\LiteCap.Tests\bin\Debug\net8.0-windows\ffmpeg\ffmpeg.exe
+Apartment: STA  Screen: {X=0,Y=0,Width=1920,Height=1080}
+[PASS] Hotkey parsing and formatting (5 ms)
+[PASS] Default settings and normalization (19 ms)
+[PASS] Settings save/load/corruption recovery (156 ms)
+[PASS] Shape geometry for rectangle, rounded, ellipse, freeform (5 ms)
+[PASS] File naming, collision suffixes and output planning (13 ms)
+[PASS] Hidden watermark LSB round-trip, capacity and tamper detection (19 ms)
+[PASS] GIF comment extension round-trip (18 ms)
+[PASS] Image export PNG/JPEG/BMP/TIFF/GIF/WebP/PDF and hidden metadata (425 ms)
+[PASS] Watermark renderer for text/time/image/tile/shape composite (179 ms)
+[PASS] Local HTTP API server auth, CORS, JSON and errors (2141 ms)
+[PASS] Screen capture dimensions and non-empty pixels (111 ms)
+[PASS] Recording engine MP4/GIF/WebM/MKV/MOV with VFR timing and hidden watermark (11156 ms)
+[PASS] Recording geometry, collision safety and failure atomicity (3630 ms)
+[PASS] Watermark extraction from all supported carriers (56 ms)
+[PASS] Concurrent recording start requests are rejected (1881 ms)
+
+RESULT: 15 passed, 0 failed
